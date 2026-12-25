@@ -1,23 +1,22 @@
 {
   "name": "RDSP Gruh Manager",
   "short_name": "RDSP Gruh",
-  "description": "RDSP गृह मॅनेजर — बाजार, रतीब, घरकामगार, बिले व उत्पन्न-खर्च व्यवस्थापक",
+  "description": "RDSP Gruh Manager — कुटुंबासाठी घरगुती बाजार, रतीब, घरकामगार, बिले व उत्पन्न-खर्च व्यवस्थापक",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "theme_color": "#0f766e",
-  "background_color": "#e6f0ef",
-  "lang": "mr",
+  "background_color": "#0f766e",
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
