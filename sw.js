@@ -1,8 +1,9 @@
-const CACHE_NAME = 'rdsp-gruh-manager-v1-054';
+const CACHE_NAME = 'rdsp-gruh-manager-v1-056';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.json',
+  './LICENSE',
   './icon-192.png',
   './icon-512.png'
 ];
